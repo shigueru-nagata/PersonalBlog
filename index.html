@@ -1,38 +1,52 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog shigueru.n</title>
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shigueru Nagata</title>
+    <style>
+        html { font-size: 18px; }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            color: rgb(17, 17, 27);
+            background-color: rgb(242, 240, 235);
+            max-width: 100ch;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem;
+            line-height: 1.65;
+        }
+        nav { margin-bottom: 2rem; }
+        nav a { color: inherit; text-decoration: none; border-bottom: 1px solid currentColor; }
+        h1 { font-size: 1.85rem; line-height: 1.2; margin: 0 0 0.75rem; }
+        article { margin-bottom: 1.5rem; }
+        article h2 { font-size: 1.2rem; margin: 0 0 0.25rem; }
+        article a { color: inherit; text-decoration: none; }
+        article a:hover { text-decoration: underline; }
+        small { font-size: 0.85rem; }
+    </style>
 </head>
 <body>
-  <div class="container">
     <header>
-      <a href="index.html" class="site-title">Mi Blog</a>
-      <nav>
-        <a href="index.html" class="active">Inicio</a>
-        <a href="about.html">Sobre mí</a>
-      </nav>
+        <nav aria-label="Primary navigation">
+            <a href="https://snagata.com/">About</a> ·
+            <a href="/blog/">Blog</a>
+        </nav>
     </header>
 
     <main>
-      <h1>Últimas Entradas</h1>
+        <h1>Blog</h1>
+        <hr>
 
-      <ul class="posts-list">
-        <li class="post-item">
-          <h2 class="post-title"><a href="posts/entrada-1.html">Mi primer artículo estático</a></h2>
-          <div class="post-date">13 de agosto, 2026</div>
-          <p class="post-summary">Un breve resumen sobre por qué decidí construir mi propio sitio web usando HTML y CSS puro sin frameworks.</p>
-        </li>
-
-        <!-- Puedes duplicar este bloque <li class="post-item"> para agregar más entradas -->
-      </ul>
+        <article>
+            <h2><a href="/blog/posts/install-pyprocar.html">Instalación de Pyprocar 6.5.0</a></h2>
+            <p><small><time datetime="2026-12-04">Diciembre 4, 2026</time></small></p>
+            <p>Instalacion de Pyprocar 6.5.0 en un entorno de Anaconda.</p>
+        </article>
     </main>
 
+    <hr>
     <footer>
-      <p>&copy; Shigueru Nagata. Construido con HTML y CSS.</p>
+        <p><small>&copy; <time datetime="2026">2026</time> Shigueru Nagata.</small></p>
     </footer>
-  </div>
 </body>
 </html>
