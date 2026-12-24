@@ -1,0 +1,76 @@
+/* Base */
+html { font-size: 18px; }
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: rgb(17, 17, 27);
+    background-color: rgb(242, 240, 235);
+    max-width: 100ch;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem;
+    line-height: 1.65;
+}
+
+nav { margin-bottom: 2rem; }
+nav a { color: inherit; text-decoration: none; border-bottom: 1px solid currentColor; }
+
+h1 { font-size: 1.85rem; line-height: 1.2; margin: 0 0 0.4rem; }
+h2 { font-size: 1.35rem; line-height: 1.3; margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.1rem; line-height: 1.4; margin: 1.5rem 0 0.4rem; }
+p { margin: 0.35rem 0 1rem; }
+
+a { color: inherit; text-underline-offset: 3px; }
+small { font-size: 0.85rem; }
+
+/* Entradas */
+.meta { color: rgba(17, 17, 27, 0.7); margin: 0 0 1.5rem; }
+
+.lang a {
+    display: inline-block;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    padding: 0.2rem 0.75rem;
+    text-decoration: none;
+}
+.lang a:hover { text-decoration: underline; }
+
+code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.9em;
+    background-color: rgba(17, 17, 27, 0.06);
+    padding: 0.15em 0.35em;
+    border-radius: 3px;
+}
+
+pre {
+    background-color: rgba(17, 17, 27, 0.06);
+    padding: 1rem 1.25rem;
+    border-radius: 4px;
+    overflow-x: auto;
+    line-height: 1.45;
+    margin: 1.25rem 0;
+}
+pre code { background-color: transparent; padding: 0; }
+
+blockquote {
+    margin: 1.25rem 0;
+    padding-left: 1rem;
+    border-left: 3px solid rgba(17, 17, 27, 0.35);
+    color: rgba(17, 17, 27, 0.85);
+}
+
+figure { margin: 1.5rem 0; }
+figure img { max-width: 100%; height: auto; display: block; }
+figcaption { font-size: 0.85rem; color: rgba(17, 17, 27, 0.75); margin-top: 0.5rem; }
+
+/* Ecuaciones (KaTeX) */
+.katex-display { overflow-x: auto; overflow-y: hidden; }
+
+/* Portada: requiere <body class="index"> */
+.index h1 { margin-bottom: 0.75rem; }
+.index p { margin: 1em 0; }
+.index article { margin-bottom: 1.5rem; }
+.index article h2 { font-size: 1.2rem; margin: 0 0 0.25rem; }
+.index article a { text-decoration: none; }
+.index article a:hover { text-decoration: underline; }
+.index article .lang a { display: inline; border: 0; padding: 0; text-decoration: underline; }
