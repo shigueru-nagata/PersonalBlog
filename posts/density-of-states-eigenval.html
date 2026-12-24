@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Computing the density of states from VASP's EIGENVAL file.">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Computing the density of states from VASP's EIGENVAL — Shigueru Nagata</title>
+    <link rel="alternate" hreflang="en" href="https://blog.snagata.com/posts/density-of-states-eigenval.html">
+    <link rel="alternate" hreflang="es" href="https://blog.snagata.com/posts/density-of-states-eigenval-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://blog.snagata.com/posts/density-of-states-eigenval.html">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.0/dist/katex.min.css" integrity="sha384-3rdsX6e5mueWyoweR9NIVmtEsUkokpBT/0ALqKKIBMr9j4qhHkaIkAcGgsE6uVlp" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.0/dist/katex.min.js" integrity="sha384-QFFtAGzvvj+bfgCGxXJlNZZR1nXEZgvG8tDLCCY1F19xl20WlfTYgguB4VcNdxYk" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.0/dist/contrib/auto-render.min.js" integrity="sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz" crossorigin="anonymous"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            renderMathInElement(document.body, {
+                delimiters: [
+                    { left: "$$", right: "$$", display: true },
+                    { left: "\\(", right: "\\)", display: false }
+                ]
+            });
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <nav aria-label="Primary navigation">
+            <a href="https://snagata.com">About</a> ·
+            <a href="https://blog.snagata.com">Blog</a>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <header>
+                <h1>Computing the density of states from VASP's EIGENVAL file</h1>
+                <p class="meta"><small><time datetime="2026-12-24">December 24, 2026</time></small></p>
+                <p class="lang"><a href="density-of-states-eigenval-es.html" hreflang="es" lang="es">Leer en español</a></p>
+            </header>
+
+            <p>Usually, VASP provides the density of states (DOS) through the <code>DOSCAR</code> file, from which a plot can be generated. However, the resolution of the grid depends on the <code>NEDOS</code> parameter, which uses a default value or can be set in the <code>INCAR</code> file.</p>
+
+            <p>If <code>NEDOS</code> is insufficient, the density of states can be computed directly from its mathematical definition:</p>
+
+            $$
+            g(E) = \sum_{n,\mathbf{k}} w_{\mathbf{k}} \, \frac{1}{\sigma\sqrt{2\pi}} \exp\left[ -\frac{(E - \varepsilon_{n\mathbf{k}})^{2}}{2\sigma^{2}} \right]
+            $$
+
+            <p>where \(w_{\mathbf{k}}\) is the weight of the \(\mathbf{k}\)-point, \(\sigma\) is the smearing width, and \(\varepsilon_{n\mathbf{k}}\) is the energy of band \(n\) at \(\mathbf{k}\).</p>
+
+            <p>WORK IN PROGRESS</p>
+        </article>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p><small><a href="../index.html">&larr; Back to all posts</a></small></p>
+        <p><small>&copy; <time datetime="2026">2026</time> Shigueru Nagata. All rights reserved.</small></p>
+    </footer>
+</body>
+</html>
+
