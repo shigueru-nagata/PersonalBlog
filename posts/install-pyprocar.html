@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guía paso a paso para instalar Pyprocar 6.5.0 en un entorno de Anaconda evitando conflictos de dependencias con numpy, vtk y pyvista.">
-    <title>Instalación de Pyprocar 6.5.0 en Anaconda — Shigueru Nagata</title>
+    <meta name="description" content="Step-by-step guide to installing Pyprocar 6.5.0 in an Anaconda environment while avoiding dependency conflicts with numpy, vtk and pyvista.">
+    <title>Installing Pyprocar 6.5.0 in Anaconda — Shigueru Nagata</title>
     <style>
         html {
             font-size: 18px;
@@ -118,7 +118,22 @@
         small {
             font-size: 0.85rem;
         }
+
+        .lang a {
+            display: inline-block;
+            border: 1px solid currentColor;
+            border-radius: 4px;
+            padding: 0.2rem 0.75rem;
+            text-decoration: none;
+        }
+
+        .lang a:hover {
+            text-decoration: underline;
+        }
     </style>
+    <link rel="alternate" hreflang="en" href="https://blog.snagata.com/posts/install-pyprocar.html">
+    <link rel="alternate" hreflang="es" href="https://blog.snagata.com/posts/install-pyprocar.es.html">
+    <link rel="alternate" hreflang="x-default" href="https://blog.snagata.com/posts/install-pyprocar.html">
 </head>
 <body>
     <header>
@@ -131,36 +146,37 @@
     <main>
         <article>
             <header>
-                <h1>Instalación de Pyprocar 6.5.0 en un entorno de Anaconda</h1>
-                <p class="meta"><small><time datetime="2026-12-04">4 de diciembre de 2026</time></small></p>
+                <h1>Installing Pyprocar 6.5.0 in an Anaconda environment</h1>
+                <p class="meta"><small><time datetime="2026-12-04">December 4, 2026</time></small></p>
+                <p class="lang"><a href="install-pyprocar.es.html" hreflang="es" lang="es">Leer en español</a></p>
             </header>
 
-            <p>Al instalar esta versión de Pyprocar directamente con <code>conda</code>, también se instalan versiones de <code>numpy</code>, <code>vtk</code> y <code>pyvista</code> que resultan incompatibles entre sí y con el propio Pyprocar. A continuación se muestra cómo configurar un entorno limpio para evitar estos conflictos.</p>
+            <p>Installing this version of Pyprocar directly with <code>conda</code> also pulls in versions of <code>numpy</code>, <code>vtk</code> and <code>pyvista</code> that are incompatible with each other and with Pyprocar itself. Here is how to set up a clean environment that avoids these conflicts.</p>
 
-            <h2>Creación del entorno de Anaconda</h2>
-            <p>Para crear el entorno de Anaconda, ejecuta el siguiente comando en la terminal:</p>
+            <h2>Creating the Anaconda environment</h2>
+            <p>To create the Anaconda environment, run the following command in your terminal:</p>
 
             <pre><code>conda create -n pyprocar python=3.12</code></pre>
 
             <blockquote>
-                <p>Python 3.12 es la versión recomendada para evitar incompatibilidades con el resto de las librerías.</p>
+                <p>Python 3.12 is the recommended version to avoid incompatibilities with the other libraries.</p>
             </blockquote>
 
-            <h2>Instalación de Pyprocar</h2>
+            <h2>Installing Pyprocar</h2>
 
-            <p>Primero, activa el entorno recién creado:</p>
+            <p>First, activate the new environment:</p>
 
             <pre><code>conda activate pyprocar</code></pre>
 
-            <p>Una vez dentro del entorno, instala los paquetes fijando sus versiones compatibles:</p>
+            <p>Once inside the environment, install the packages, pinning compatible versions:</p>
 
             <pre><code>pip install "pyprocar==6.5.0" "numpy&lt;2" "vtk==9.3.1" "pyvista&lt;0.44"</code></pre>
 
             <blockquote>
-                <p>Es importante utilizar <code>pip</code> para instalar tanto las dependencias como el propio Pyprocar.</p>
+                <p>It is important to use <code>pip</code> to install both the dependencies and Pyprocar itself.</p>
             </blockquote>
 
-            <p>Finalmente, si deseas comprobar que todo se instaló correctamente y funciona sin errores, ejecuta el siguiente comando:</p>
+            <p>Finally, to check that everything was installed correctly and works without errors, run the following command:</p>
 
             <pre><code>python -c "import numpy, vtk, pyvista, pyprocar; print(numpy.__version__, vtk.__version__, pyvista.__version__, pyprocar.__version__)"</code></pre>
         </article>
@@ -169,7 +185,7 @@
     <hr>
 
     <footer>
-        <p><small><a href="../index.html">&larr; Volver a todas las entradas</a></small></p>
+        <p><small><a href="../index.html">&larr; Back to all posts</a></small></p>
         <p><small>&copy; <time datetime="2026">2026</time> Shigueru Nagata. All rights reserved.</small></p>
     </footer>
 </body>
